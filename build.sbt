@@ -8,5 +8,5 @@ lazy val root = project
     scalaVersion := scala3Version,
     scalafmtOnCompile := true,
     libraryDependencies += "org.scalameta" %% "munit" % "1.3.6" % Test,
-    libraryDependencies += "com.microsoft.playwright" % "playwright" % "1.65.1"
+    libraryDependencies += "com.microsoft.playwright" % "playwright" % "1.65.2"
   )
